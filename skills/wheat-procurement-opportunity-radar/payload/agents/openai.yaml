@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "小麦采购招投标商机雷达"
+display_name_en: "Wheat Procurement Opportunity Radar"
+short_description: "查询储备、加工及经营主体的小麦原粮采购和竞价采购商机"
+description: "查询小麦采购招采线索，按采购主体用途、品种类型、产地年度、等级质量、数量批次、交货地点期限、包装运输、验收复检、报价税费、保证金、结算和金额口径核验，并排除小麦销售拍卖、小麦种子、面粉制品、饲料成品、物流加工服务和孤立质量检测；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $wheat-procurement-opportunity-radar 查询小麦采购商机，并保留品种等级、收获年度、数量、交货、报价和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天小麦采购项目，先看第1页。"
+  - "查河南、山东储备小麦、普通小麦和优质小麦采购商机。"
+  - "分析近6个月小麦采购中标线索，说明品种等级、收获年度、数量、交货、报价和金额口径。"
+examples_en:
+  - "Find nationwide wheat procurement tenders from the past 30 days, starting with page one."
+  - "Find reserve, standard and high-quality wheat procurement opportunities in Henan and Shandong."
+  - "Analyze six months of wheat procurement awards by variety, grade, crop year, quantity, delivery, quotation and amount basis."
+interface:
+  display_name: "小麦采购招投标商机雷达"
+  short_description: "查询储备、加工及经营主体的小麦原粮采购和竞价采购商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $wheat-procurement-opportunity-radar 查询小麦采购商机。"
